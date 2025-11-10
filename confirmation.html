@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Booking Confirmed — BusTime Rwanda</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="confirmation.css">
+</head>
+<body>
+  <div class="page-bg">
+    <main class="confirm-wrap" role="region" aria-labelledby="confirm-title">
+      <div class="confirm-card">
+        <div class="confirm-top">
+          <div class="icon-circle" aria-hidden>
+            <svg width="44" height="44" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="12" cy="12" r="11" fill="#E6FBF0"/>
+              <path d="M9.5 12.8l1.8 1.8 4.2-5" stroke="#12A94A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+
+          <div class="confirm-head">
+            <h1 id="confirm-title">Booking Confirmed!</h1>
+            <p class="confirm-sub">Your booking has been successfully completed. A confirmation email has been sent to <strong>user@example.com</strong>.</p>
+          </div>
+        </div>
+
+        <section class="details-card" aria-labelledby="details-title">
+          <h2 id="details-title">Booking Details</h2>
+
+          <dl class="details-grid">
+            <div class="detail-row">
+              <dt>Booking ID:</dt>
+              <dd>b1762514617978</dd>
+            </div>
+
+            <div class="detail-row">
+              <dt>Route:</dt>
+              <dd>Kigali → Musanze</dd>
+            </div>
+
+            <div class="detail-row">
+              <dt>Bus Number:</dt>
+              <dd>HE-001</dd>
+            </div>
+
+            <div class="detail-row">
+              <dt>Departure:</dt>
+              <dd>09:00</dd>
+            </div>
+
+            <div class="detail-row">
+              <dt>Seats:</dt>
+              <dd></dd>
+            </div>
+
+            <div class="detail-row total">
+              <dt>Total Paid:</dt>
+              <dd class="price">3,000 <span class="currency">RWF</span></dd>
+            </div>
+          </dl>
+        </section>
+
+        <div class="actions">
+          <a class="btn btn-primary" href="notification.html">View Notifications</a>
+          <a class="btn btn-ghost" href="script.html">Back to Home</a>
+        </div>
+      </div>
+    </main>
+  </div>
+</html>
+<script src="confirmation.js"></script>
+</body>

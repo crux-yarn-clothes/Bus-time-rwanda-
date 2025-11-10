@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Notifications — Horizon Express</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="notification.css">
+</head>
+<body>
+  <header class="main-header">
+        <nav class="nav-container">
+            <!-- Logo -->
+            <a href="/" class="logo">
+                <span class="logo-icon">🚌</span>
+                <span class="logo-text">Horizon Express</span>
+            </a>
+
+            <!-- Navigation Links -->
+            <ul class="nav-menu">
+                <li><a href="script.html" class="nav-link active">
+                    <i class="nav-icon">🏠</i>
+                    <span>Home</span>
+                </a></li>
+                <li><a href="schedule.html" class="nav-link">
+                    <i class="nav-icon">📅</i>
+                    <span>Schedule</span>
+                </a></li>
+                <li><a href="book ticket.html" class="nav-link">
+                    <i class="nav-icon">🎟️</i>
+                    <span>Book Ticket</span>
+                </a></li>
+                <li><a href="notification.html" class="nav-link">
+                    <i class="nav-icon">🔔</i>
+                    <span>Notifications</span>
+                </a></li>
+                <li><a href="contact.html" class="nav-link">
+                    <i class="nav-icon">📞</i>
+                    <span>Contact</span>
+                </a></li>
+            </ul>
+        </nav>
+    </header>
+  <main class="page">
+    <header class="page-header">
+      <div class="title-wrap">
+        <h1>Notifications</h1>
+        <p class="subtitle">Stay updated with real-time bus alerts and updates</p>
+      </div>
+
+      <div class="header-actions">
+        <span class="unread">2 unread</span>
+        <button class="btn outline small">Mark All as Read</button>
+        <button class="btn outline small">Clear All</button>
+      </div>
+    </header>
+
+    <section class="settings-card" aria-labelledby="settings-title">
+      <div class="settings-header">
+        <div class="icon-wrap" aria-hidden>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 22c1.1046 0 2-.8954 2-2H10c0 1.1046.8954 2 2 2z" fill="#1E40AF"/>
+            <path d="M18 16v-5c0-3.07-1.63-5.64-4.5-6.32V4a1.5 1.5 0 10-3 0v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z" fill="#1E40AF"/>
+          </svg>
+        </div>
+        <div>
+          <h2 id="settings-title">Notification Settings</h2>
+          <p class="muted">Customize your alert preferences</p>
+        </div>
+      </div>
+
+      <div class="settings-list">
+        <div class="setting">
+          <div class="setting-text">
+            <strong>Enable Notifications</strong>
+            <div class="muted">Receive all bus alerts and updates</div>
+          </div>
+          <label class="toggle">
+            <input type="checkbox" checked>
+            <span class="knob" aria-hidden></span>
+          </label>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="setting">
+          <div class="setting-text">
+            <strong>Arrival Alerts</strong>
+            <div class="muted">Get notified when your bus is approaching</div>
+          </div>
+          <label class="toggle">
+            <input type="checkbox" checked>
+            <span class="knob" aria-hidden></span>
+          </label>
+        </div>
+
+        <div class="setting">
+          <div class="setting-text">
+            <strong>Delay Alerts</strong>
+            <div class="muted">Be informed about bus delays and cancellations</div>
+          </div>
+          <label class="toggle">
+            <input type="checkbox" checked>
+            <span class="knob" aria-hidden></span>
+          </label>
+        </div>
+
+        <div class="setting">
+          <div class="setting-text">
+            <strong>Departure Alerts</strong>
+            <div class="muted">Know when buses depart from stations</div>
+          </div>
+          <label class="toggle">
+            <input type="checkbox">
+            <span class="knob" aria-hidden></span>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- optional: notifications list would go here -->
+  </main>
+  <main class="page">
+    <header class="page-header">
+      <div class="title-wrap">
+        <p class="subtitle">Stay updated with real-time bus alerts and updates</p>
+      </div>
+
+      <div class="header-actions">
+        
+        
+        
+      </div>
+    </header>
+
+    <section class="notifications-list" aria-label="Notifications">
+      <article class="notice success">
+        <header class="notice-head">
+          <div class="notice-meta">
+            <span class="badge">Bus Arriving Soon</span>
+            <small class="tag">VE-102</small>
+          </div>
+          <button class="close" aria-label="dismiss">×</button>
+        </header>
+
+        <p class="notice-body">Bus VE-001 to Musanze will arrive at Nyabugogo in 5 minutes</p>
+
+        <footer class="notice-foot">
+          <time datetime="PT2M">2 minutes ago</time>
+        </footer>
+      </article>
+
+      <article class="notice warn">
+        <header class="notice-head">
+          <div class="notice-meta">
+            <span class="badge">Bus Delayed</span>
+            <small class="tag">NL-401</small>
+          </div>
+          <button class="close" aria-label="dismiss">×</button>
+        </header>
+
+        <p class="notice-body">Bus NL-401 to Rubavu has been delayed by 15 minutes due to traffic</p>
+
+        <footer class="notice-foot">
+          <time datetime="PT15M">15 minutes ago</time>
+        </footer>
+      </article>
+
+      <article class="notice">
+        <header class="notice-head">
+          <div class="notice-meta">
+            <span class="badge neutral">Bus Departed</span>
+            <small class="tag">VE-101</small>
+          </div>
+          <button class="close" aria-label="dismiss">×</button>
+        </header>
+
+        <p class="notice-body">Bus VE-101 has departed from Nyabugogo to Musanze</p>
+
+        <footer class="notice-foot">
+          <time datetime="PT1H">1 hour ago</time>
+        </footer>
+      </article>
+
+      <article class="notice info">
+        <header class="notice-head">
+          <div class="notice-meta">
+            <span class="badge neutral">Schedule Update</span>
+          </div>
+          <button class="close" aria-label="dismiss">×</button>
+        </header>
+
+        <p class="notice-body">New afternoon schedule available for Kigali–Huye route</p>
+
+        <footer class="notice-foot">
+          <time datetime="PT2H">2 hours ago</time>
+        </footer>
+      </article>
+    </section>
+  </main>
+  <footer class="footer">
+  <link rel="stylesheet" href="notification.css">
+  <div class="footer-inner">
+    <div class="footer-col brand">
+      <h3 class="brand-title">BusTime Rwanda</h3>
+      <p class="brand-desc">Your reliable companion for real-time bus schedules across Rwanda. Never miss a bus again.</p>
+    </div>
+
+    <div class="footer-col links">
+      <h4 class="col-title">Quick Links</h4>
+      <ul class="quick-links" aria-label="Quick Links">
+        <li><a href="script.html">Home</a></li>
+        <li><a href="schedule.html">Bus Schedules</a></li>
+        <li><a href="notification.html">Notifications</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col contact">
+      <h4 class="col-title">Contact Info</h4>
+      <ul class="contact-list">
+        <li><strong>Email:</strong> <a href="mailto:info@bustime.rw">info@bustime.rw</a></li>
+        <li><strong>Phone:</strong> +250 788 000 000</li>
+        <li><strong>Address:</strong> Kigali, Rwanda</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-divider" role="presentation"></div>
+
+  <div class="footer-bottom">
+    <small>© 2025 BusTime Rwanda. All rights reserved.</small>
+  </div>
+</footer>
+<script src="notification.js"></script>
+</body>
+</html>

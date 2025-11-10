@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bus Schedules — Horizon Express</title>
+  <link rel="stylesheet" href="schedule.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+   <header class="main-header">
+        <nav class="nav-container">
+            <!-- Logo -->
+            <a href="script.html" class="logo">
+                <span class="logo-icon">🚌</span>
+                <span class="logo-text">Horizon Express</span>
+            </a>
+
+            <!-- Navigation Links -->
+            <ul class="nav-menu">
+                <li><a href="script.html" class="nav-link active">
+                    <i class="nav-icon">🏠</i>
+                    <span>Home</span>
+                </a></li>
+                <li><a href="schedule.html" class="nav-link">
+                    <i class="nav-icon">📅</i>
+                    <span>Schedule</span>
+                </a></li>
+                <li><a href="book ticket.html" class="nav-link">
+                    <i class="nav-icon">🎟️</i>
+                    <span>Book Ticket</span>
+                </a></li>
+                <li><a href="notification.html" class="nav-link">
+                    <i class="nav-icon">🔔</i>
+                    <span>Notifications</span>
+                </a></li>
+                <li><a href="contact.html" class="nav-link">
+                    <i class="nav-icon">📞</i>
+                    <span>Contact</span>
+                </a></li>
+            </ul>
+        </nav>
+    </header>
+  <main class="page">
+    <header class="page-header">
+      <h1>Bus Schedules</h1>
+      <p class="subtitle">Real-time bus schedules for all Horizon Express routes</p>
+    </header>
+
+    <section class="search-card" aria-labelledby="search-heading">
+      <h2 id="search-heading" class="sr-only">Search Routes</h2>
+      <div class="search-row">
+        <label class="search-field">
+          <span class="input-icon" aria-hidden>📍</span>
+          <input type="text" placeholder="From (e.g., Kigali)" aria-label="From">
+        </label>
+        <label class="search-field">
+          <span class="input-icon" aria-hidden>📍</span>
+          <input type="text" placeholder="To (e.g., Musanze)" aria-label="To">
+        </label>
+        <button class="btn-clear" type="button">Clear</button>
+      </div>
+    </section>
+
+    <section class="schedule-list" aria-label="Bus schedule list">
+      <!-- schedule item -->
+      <article class="schedule-item">
+        <div class="left">
+          <div class="route-title">
+            <div class="icon" aria-hidden>
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="12" r="12" fill="#E7F1FF"/>
+                <path d="M6 8v6h12V8a4 4 0 0 0-4-4H10a4 4 0 0 0-4 4z" fill="#2B7FFF"/>
+                <rect x="7" y="15" width="3" height="2" rx="1" fill="#2B7FFF"/>
+                <rect x="14" y="15" width="3" height="2" rx="1" fill="#2B7FFF"/>
+              </svg>
+            </div>
+            <div class="route-names">
+              <div class="main">
+                <span class="from">Kigali</span>
+                <span class="sep">→</span>
+                <span class="to">Musanze</span>
+              </div>
+              <div class="route-sub">Bus HE-001 • 95 km</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="center">
+          <div class="grid">
+            <div class="grid-item">
+              <div class="label">Departure</div>
+              <div class="value">06:00</div>
+            </div>
+            <div class="grid-item">
+              <div class="label">Arrival</div>
+              <div class="value">08:30</div>
+            </div>
+            <div class="grid-item">
+              <div class="label">Duration</div>
+              <div class="value">2.5 hours</div>
+            </div>
+            <div class="grid-item">
+              <div class="label">Available seats</div>
+              <div class="value pill">44seats</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="right">
+          <div class="price">
+            <div class="label muted">Price per seat</div>
+            <div class="amount">3,000 RWF</div>
+          </div>
+          <a href="booknow.html"><button class="btn-book">Book Now</button></a>
+        </div>
+      </article>
+
+      <!-- copied items to reflect the full list -->
+      <article class="schedule-item">
+        <div class="left">
+          <div class="route-title">
+            <div class="icon" aria-hidden><!-- svg same as above --><svg width="34" height="34" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="12" fill="#E7F1FF"/><path d="M6 8v6h12V8a4 4 0 0 0-4-4H10a4 4 0 0 0-4 4z" fill="#2B7FFF"/><rect x="7" y="15" width="3" height="2" rx="1" fill="#2B7FFF"/><rect x="14" y="15" width="3" height="2" rx="1" fill="#2B7FFF"/></svg></div>
+            <div class="route-names">
+              <div class="main"><span class="from">Kigali</span><span class="sep">→</span><span class="to">Musanze</span></div>
+              <div class="route-sub">Bus HE-002 • 95 km</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="center">
+          <div class="grid">
+            <div class="grid-item"><div class="label">Departure</div><div class="value">09:00</div></div>
+            <div class="grid-item"><div class="label">Arrival</div><div class="value">11:30</div></div>
+            <div class="grid-item"><div class="label">Duration</div><div class="value">2.5 hours</div></div>
+            <div class="grid-item"><div class="label">Available seats</div><div class="value pill">45 seats</div></div>
+          </div>
+        </div>
+
+        <div class="right">
+          <div class="price"><div class="label muted">Price per seat</div><div class="amount">3,000 RWF</div></div>
+         <a href="booknow.html"><button class="btn-book">Book Now</button></a> 
+        </div>
+      </article>
+
+      <article class="schedule-item">
+        <div class="left">
+          <div class="route-title">
+            <div class="icon" aria-hidden><!-- svg --><svg width="34" height="34" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="12" fill="#E7F1FF"/><path d="M6 8v6h12V8a4 4 0 0 0-4-4H10a4 4 0 0 0-4 4z" fill="#2B7FFF"/><rect x="7" y="15" width="3" height="2" rx="1" fill="#2B7FFF"/><rect x="14" y="15" width="3" height="2" rx="1" fill="#2B7FFF"/></svg></div>
+            <div class="route-names">
+              <div class="main"><span class="from">Kigali</span><span class="sep">→</span><span class="to">Huye</span></div>
+              <div class="route-sub">Bus HE-010 • 125 km</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="center">
+          <div class="grid">
+            <div class="grid-item"><div class="label">Departure</div><div class="value">07:00</div></div>
+            <div class="grid-item"><div class="label">Arrival</div><div class="value">09:00</div></div>
+            <div class="grid-item"><div class="label">Duration</div><div class="value">2 hours</div></div>
+            <div class="grid-item"><div class="label">Available seats</div><div class="value pill">12 seats</div></div>
+          </div>
+        </div>
+
+        <div class="right">
+          <div class="price"><div class="label muted">Price per seat</div><div class="amount">2,500 RWF</div></div>
+          <a href="booknow.html"><button class="btn-book">Book Now</button></a>
+        </div>
+      </article>
+
+      <!-- add more schedule-item blocks as needed -->
+    </section>
+  </main>
+   </section>
+      <footer class="footer">
+  <link rel="stylesheet" href="notification.css">
+  <div class="footer-inner">
+    <div class="footer-col brand">
+      <h3 class="brand-title">BusTime Rwanda</h3>
+      <p class="brand-desc">Your reliable companion for real-time bus schedules across Rwanda. Never miss a bus again.</p>
+    </div>
+
+    <div class="footer-col links">
+      <h4 class="col-title">Quick Links</h4>
+      <ul class="quick-links" aria-label="Quick Links">
+        <li><a href="script.html">Home</a></li>
+        <li><a href="schedule.html">Bus Schedules</a></li>
+        <li><a href="notification.html">Notifications</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col contact">
+      <h4 class="col-title">Contact Info</h4>
+      <ul class="contact-list">
+        <li><strong>Email:</strong> <a href="mailto:info@bustime.rw">info@bustime.rw</a></li>
+        <li><strong>Phone:</strong> +250 788 000 000</li>
+        <li><strong>Address:</strong> Kigali, Rwanda</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-divider" role="presentation"></div>
+
+  <div class="footer-bottom">
+    <small>© 2025 BusTime Rwanda. All rights reserved.</small>
+  </div>
+</footer>
+<script src="schedule.js"></script>
+</body>
+</html>

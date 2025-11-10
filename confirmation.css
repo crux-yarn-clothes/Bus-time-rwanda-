@@ -1,0 +1,146 @@
+:root{
+  --bg: #f7fafc;
+  --card: #ffffff;
+  --muted: #6b7280;
+  --accent: #0b1220;
+  --primary: #0b1020;
+  --accent-green: #12A94A;
+  --radius: 12px;
+  --shadow: 0 10px 30px rgba(2,6,23,0.08);
+  font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--accent);-webkit-font-smoothing:antialiased;}
+
+.page-bg{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:40px 20px;
+}
+
+/* centered confirmation card */
+.confirm-wrap{ width:100%; max-width:760px; }
+.confirm-card{
+  background:var(--card);
+  border-radius:18px;
+  padding:34px;
+  box-shadow:var(--shadow);
+  border:1px solid rgba(2,6,23,0.05);
+}
+
+/* top area */
+.confirm-top{
+  display:flex;
+  gap:18px;
+  align-items:center;
+  margin-bottom:22px;
+}
+.icon-circle{
+  width:64px;
+  height:64px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.confirm-head h1{
+  margin:0;
+  font-size:20px;
+  font-weight:700;
+  color:#0f1724;
+}
+.confirm-sub{
+  margin:8px 0 0;
+  color:var(--muted);
+  font-size:14px;
+  line-height:1.5;
+}
+
+/* booking details box */
+.details-card{
+  margin-top:8px;
+  background:transparent;
+  border-radius:12px;
+  padding:18px;
+  border:1px solid rgba(2,6,23,0.06);
+  margin-bottom:20px;
+}
+.details-card h2{
+  margin:0 0 12px;
+  font-size:16px;
+  font-weight:700;
+  color:#111827;
+}
+
+/* definition list grid */
+.details-grid{
+  margin:0;
+  padding:0;
+}
+.detail-row{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:10px 0;
+  border-top:1px solid rgba(2,6,23,0.03);
+}
+.detail-row:first-of-type{ border-top:0; padding-top:6px; }
+.detail-row dt{
+  color:var(--muted);
+  font-size:14px;
+}
+.detail-row dd{
+  margin:0;
+  font-weight:600;
+  color:#111827;
+  font-size:14px;
+}
+
+/* total row emphasized */
+.detail-row.total dt{ font-weight:600; color:#111827; }
+.detail-row.total dd{ color:var(--accent-green); font-weight:700; }
+
+/* price small currency */
+.price .currency{ font-weight:600; color:var(--muted); font-size:13px; margin-left:6px; }
+
+/* actions */
+.actions{
+  display:flex;
+  gap:12px;
+  justify-content:center;
+  margin-top:6px;
+}
+.btn{
+  display:inline-block;
+  text-decoration:none;
+  text-align:center;
+  padding:12px 18px;
+  border-radius:12px;
+  font-weight:700;
+  font-size:14px;
+  min-width:140px;
+}
+.btn-primary{
+  background:var(--primary);
+  color:#fff;
+  box-shadow:0 6px 18px rgba(2,6,23,0.08);
+}
+.btn-ghost{
+  background:transparent;
+  color:var(--accent);
+  border:1px solid rgba(2,6,23,0.06);
+}
+
+/* responsive */
+@media (max-width:520px){
+  .confirm-card{ padding:20px; border-radius:14px; }
+  .confirm-top{ gap:12px; align-items:flex-start; }
+  .icon-circle{ width:52px; height:52px; }
+  .confirm-head h1{ font-size:18px; }
+  .actions{ flex-direction:column; gap:10px; }
+  .btn{ width:100%; min-width:0; }
+}

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Ticket - Horizon Express</title>
+    <link rel="stylesheet" href="booknow.css">
+</head>
+<body>
+     <header class="main-header">
+        <nav class="nav-container">
+            <!-- Logo -->
+            <a href="/" class="logo">
+                <span class="logo-icon">🚌</span>
+                <span class="logo-text">Horizon Express</span>
+            </a>
+
+            <!-- Navigation Links -->
+            <ul class="nav-menu">
+                <li><a href="script.html" class="nav-link active">
+                    <i class="nav-icon">🏠</i>
+                    <span>Home</span>
+                </a></li>
+                <li><a href="schedule.html" class="nav-link">
+                    <i class="nav-icon">📅</i>
+                    <span>Schedule</span>
+                </a></li>
+                <li><a href="booknow.html" class="nav-link">
+                    <i class="nav-icon">🎟️</i>
+                    <span>Book Ticket</span>
+                </a></li>
+                <li><a href="notification.html" class="nav-link">
+                    <i class="nav-icon">🔔</i>
+                    <span>Notifications</span>
+                </a></li>
+                <li><a href="contact.html" class="nav-link">
+                    <i class="nav-icon">📞</i>
+                    <span>Contact</span>
+                </a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="container">
+        <header class="page-header">
+            <h1>Book Your Ticket</h1>
+            <p class="subtitle">Complete your booking in a few simple steps</p>
+        </header>
+
+        <div class="booking-container">
+            <section class="trip-details">
+                <h2>Trip Details</h2>
+                
+                <div class="route-card">
+                    <div class="route-info">
+                        <div class="location">
+                            <i class="icon-location">📍</i>
+                            <div class="place">
+                                <strong>Kigali</strong>
+                                <span class="label">Origin</span>
+                            </div>
+                        </div>
+                        <div class="arrow">→</div>
+                        <div class="location">
+                            <i class="icon-location">📍</i>
+                            <div class="place">
+                                <strong>Musanze</strong>
+                                <span class="label">Destination</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="trip-info">
+                        <div class="info-item">
+                            <i class="icon-bus">🚌</i>
+                            <div class="detail">
+                                <span class="label">Bus Number</span>
+                                <strong>HE-001</strong>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="icon-time">⏰</i>
+                            <div class="detail">
+                                <span class="label">Departure</span>
+                                <strong>09:00</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div><br><hr>
+                <h2>Passenger Information</h2>
+                <p class="section-subtitle">Please provide your details</p>
+                
+                <form class="passenger-form">
+                    <div class="form-group">
+                        <label for="fullName">Full Name *</label>
+                        <input type="text" id="fullName" placeholder="John Doe" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" placeholder="john@example.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" placeholder="+250 XXX XXX XXX">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="seats">Number of seats</label>
+                        <div class="seats-input">
+                            <input type="number" id="seats" value="1" min="1" max="45">
+                            <span class="seats-available">45 seats available</span>
+                        </div>
+                    </div>
+                </form>
+            </section>
+
+            <section class="order-summary">
+                <h2>Order Summary</h2>
+                <div class="summary-card">
+                    <div class="summary-item">
+                        <span>Price per seat</span>
+                        <strong>3,000 RWF</strong>
+                    </div>
+                    <div class="summary-item">
+                        <span>Number of seats</span>
+                        <strong>1</strong>
+                    </div>
+                    <div class="summary-item">
+                        <span>Duration</span>
+                        <strong>2.5 hours</strong>
+                    </div>
+                    <div class="summary-item">
+                        <span>Distance</span>
+                        <strong>95 km</strong>
+                    </div>
+                    <div class="summary-total">
+                        <span>Total Amount</span>
+                        <strong>3,000 RWF</strong>
+                    </div>
+                   
+                    <a href="confirmation.html"> <button class="btn-paypal">
+                        <i class="icon-paypal">💳</i>
+                        Pay with PayPal
+                    </button></a>
+                </div>
+                
+            </section>
+
+           
+        </div>
+    </main>
+      <footer class="footer">
+  <link rel="stylesheet" href="notification.css">
+  <div class="footer-inner">
+    <div class="footer-col brand">
+      <h3 class="brand-title">BusTime Rwanda</h3>
+      <p class="brand-desc">Your reliable companion for real-time bus schedules across Rwanda. Never miss a bus again.</p>
+    </div>
+
+    <div class="footer-col links">
+      <h4 class="col-title">Quick Links</h4>
+      <ul class="quick-links" aria-label="Quick Links">
+        <li><a href="script.html">Home</a></li>
+        <li><a href="schedule.html">Bus Schedules</a></li>
+        <li><a href="notification.html">Notifications</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col contact">
+      <h4 class="col-title">Contact Info</h4>
+      <ul class="contact-list">
+        <li><strong>Email:</strong> <a href="mailto:info@bustime.rw">info@bustime.rw</a></li>
+        <li><strong>Phone:</strong> +250 788 000 000</li>
+        <li><strong>Address:</strong> Kigali, Rwanda</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-divider" role="presentation"></div>
+
+  <div class="footer-bottom">
+    <small>© 2025 BusTime Rwanda. All rights reserved.</small>
+  </div>
+</footer>
+</html>
+<script scr="booknow.js"></script>
+</body>
